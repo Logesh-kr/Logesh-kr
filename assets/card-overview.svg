@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 215" width="100%" height="100%">
+  <style>
+    .card-frame { transition: stroke 0.25s ease, fill 0.25s ease; }
+    .arrow-icon { transition: fill 0.25s ease; }
+    svg:hover .card-frame { stroke: #FF4D00; fill: #0C0C0F; }
+    svg:hover .arrow-icon { fill: #FF4D00; }
+  </style>
+  <rect class="card-frame" x="0.75" y="0.75" width="386.5" height="213.5" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.5" />
+  
+    <text x="24" y="34" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.2">OVERVIEW</text>
+    <text class="arrow-icon" x="364" y="35" text-anchor="end" fill="#52525B" font-family="'Inter', sans-serif" font-size="14">↗</text>
+
+    <g transform="translate(24, 74)">
+      <text x="0" y="0" fill="#71717A" font-family="'Inter', -apple-system, sans-serif" font-size="12">Repositories</text>
+      <text x="0" y="30" fill="#FAFAFA" font-family="'Inter', -apple-system, sans-serif" font-size="28" font-weight="700">14</text>
+
+      <text x="122" y="0" fill="#71717A" font-family="'Inter', -apple-system, sans-serif" font-size="12">Stars</text>
+      <text x="122" y="30" fill="#FAFAFA" font-family="'Inter', -apple-system, sans-serif" font-size="28" font-weight="700">5</text>
+
+      <text x="234" y="0" fill="#71717A" font-family="'Inter', -apple-system, sans-serif" font-size="12">Followers</text>
+      <text x="234" y="30" fill="#FAFAFA" font-family="'Inter', -apple-system, sans-serif" font-size="28" font-weight="700">1</text>
+    </g>
+
+    <line x1="24" y1="130" x2="364" y2="130" stroke="#18181B" stroke-width="1" />
+
+    <g transform="translate(24, 156)">
+      <text x="0" y="0" fill="#71717A" font-family="'Inter', -apple-system, sans-serif" font-size="12">Latest Active Target</text>
+      <text x="0" y="25" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="600">Logesh-kr</text>
+      <text x="340" y="25" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">2026-12-04</text>
+    </g>
+    
+</svg>

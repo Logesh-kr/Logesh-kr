@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 164" width="100%" height="100%">
+  <style>
+    .card-frame { transition: stroke 0.25s ease, fill 0.25s ease; }
+    .arrow-icon { transition: fill 0.25s ease; }
+    svg:hover .card-frame { stroke: #FF4D00; fill: #0C0C0F; }
+    svg:hover .arrow-icon { fill: #FF4D00; }
+  </style>
+  <rect class="card-frame" x="0.75" y="0.75" width="386.5" height="162.5" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.5" />
+  
+        <text x="24" y="34" fill="#FAFAFA" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700">TraffIQ-Intelligent-Traf</text>
+        <text class="arrow-icon" x="364" y="35" text-anchor="end" fill="#52525B" font-family="'Inter', sans-serif" font-size="14">↗</text>
+
+        <text x="24" y="66" fill="#A1A1AA" font-family="'Inter', -apple-system, sans-serif" font-size="12.5">Systems &amp; algorithmic engineering implementati</text>
+        <text x="24" y="85" fill="#A1A1AA" font-family="'Inter', -apple-system, sans-serif" font-size="12.5">on.</text>
+
+        <line x1="24" y1="114" x2="364" y2="114" stroke="#18181B" stroke-width="1" />
+
+        <circle cx="29" cy="136" r="4.5" fill="#FF4D00" />
+        <text x="41" y="140" fill="#E4E4E7" font-family="'Inter', -apple-system, sans-serif" font-size="12" font-weight="500">Java</text>
+
+        <text x="364" y="140" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">★ 0   ⑂ 0</text>
+        
+</svg>
