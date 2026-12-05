@@ -24,7 +24,7 @@
         <g transform="translate(0, 42)">
           <circle cx="5" cy="-4" r="4" fill="#FF4D00" />
           <text x="16" y="0" fill="#E4E4E7" font-family="'Inter', -apple-system, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
-          <text x="162" y="0" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">69.8%</text>
+          <text x="162" y="0" text-anchor="end" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">69.7%</text>
         </g>
         
         <g transform="translate(174, 42)">
