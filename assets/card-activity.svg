@@ -15,7 +15,7 @@
     </defs>
 
     <text x="24" y="34" fill="#71717A" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="1.2">14-DAY ACTIVITY</text>
-    <text x="344" y="34" text-anchor="end" fill="#FF4D00" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600">1 commits</text>
+    <text x="344" y="34" text-anchor="end" fill="#FF4D00" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600">2 commits</text>
     <text class="arrow-icon" x="366" y="35" text-anchor="end" fill="#52525B" font-family="'Inter', sans-serif" font-size="14">↗</text>
 
     <line x1="24" y1="78" x2="364" y2="78" stroke="#18181B" stroke-width="1" stroke-dasharray="3 3" />
