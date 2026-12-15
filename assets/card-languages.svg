@@ -18,7 +18,7 @@
 
     <g transform="translate(24, 68)">
       <g clip-path="url(#barClip)">
-        <rect x="0" y="0" width="237" height="10" fill="#FF4D00" /><rect x="239" y="0" width="91" height="10" fill="#FAFAFA" /><rect x="332" y="0" width="9" height="10" fill="#71717A" /><rect x="343" y="0" width="4" height="10" fill="#3F3F46" />
+        <rect x="0" y="0" width="236" height="10" fill="#FF4D00" /><rect x="238" y="0" width="91" height="10" fill="#FAFAFA" /><rect x="331" y="0" width="9" height="10" fill="#71717A" /><rect x="342" y="0" width="4" height="10" fill="#3F3F46" />
       </g>
       
         <g transform="translate(0, 42)">
